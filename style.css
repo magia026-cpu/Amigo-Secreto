@@ -1,0 +1,112 @@
+
+/* General styles */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+.main-content {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-banner {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.main-title {
+  font-family: 'Merriweather', serif;
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.header-banner img {
+  max-width: 100%;
+  height: auto;
+}
+
+.input-section {
+  text-align: center;
+}
+
+.section-title {
+  font-size: 1.2em;
+  margin-bottom: 15px;
+}
+
+.input-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input-name {
+  padding: 10px;
+  font-size: 1em;
+  width: 60%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.button-add {
+  padding: 10px 15px;
+  font-size: 1em;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.button-add:hover {
+  background-color: #45a049;
+}
+
+.name-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+}
+
+.name-list li {
+  background-color: #e0f7fa;
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 4px;
+}
+
+.button-container {
+  margin-top: 20px;
+}
+
+.button-draw {
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.button-draw:hover {
+  background-color: #1976D2;
+}
+
+.result-list {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #4CAF50;
+  font-size: 1.2em;
+}

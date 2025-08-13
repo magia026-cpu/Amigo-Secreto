@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> <!-- Define la codificación de caracteres como UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Configura la vista para dispositivos móviles -->
+    <link rel="stylesheet" href="style.css"> <!-- Enlaza la hoja de estilos externa -->
+    <link rel="preconnect" href=" <!-- Línea incompleta, debería especificar una URL -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <!-- Optimiza la carga de fuentes desde Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;400;700;900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet"> 
+    <title>Amigo Secreto</title> <!-- Título de la página que aparece en la pestaña del navegador -->
+</head>
+
+<body>
+    <main class="main-content"> <!-- Contenedor principal del contenido de la página -->
+        <header class="header-banner"> <!-- Encabezado con título e imagen -->
+            <h1 class="main-title">Amigo Secreto</h1> <!-- Título principal de la página -->
+            <img src="assets/amigoSecreto.jpeg" alt="Imagen representativa de amigo secreto"> <!-- Imagen decorativa del encabezado -->
+        </header>
+        
+        <section class="input-section"> <!-- Sección para ingresar nombres y realizar el sorteo -->
+            <h2 class="section-title">Escribe el nombre de tus amigos</h2> <!-- Subtítulo de la sección -->
+            <div class="input-wrapper"> <!-- Contenedor del campo de entrada y botón -->
+                <input type="text" id="amigo" class="input-name" placeholder="Escribe un nombre"> <!-- Campo de texto para ingresar un nombre -->
+                <button class="button-add" onclick="agregarAmigo()">Añadir</button> <!-- Botón para añadir el nombre a la lista -->
+            </div>
+           
+            <ul id="listaAmigos" class="name-list" aria-labelledby="listaAmigos" role="list"></ul> <!-- Lista donde se mostrarán los nombres ingresados -->
+            <ul id="resultado" class="result-list" aria-live="polite"></ul> <!-- Lista donde se mostrará el resultado del sorteo -->
+
+            <div class="button-container"> <!-- Contenedor del botón de sorteo -->
+                <button class="button-draw" onclick="sortearAmigo()" aria-label="Sortear amigo secreto"> <!-- Botón para realizar el sorteo -->
+                    <img src="assets/play_circle_outline.png" alt="Ícono para sortear"> <!-- Ícono decorativo del botón -->
+                    Sortear amigo
+                </button>
+            </div>
+
+            <div class="button-container"> <!-- Contenedor del botón de reinicio -->
+                <button onclick="reiniciarLista()" class="button-reset"> <!-- Botón para reiniciar la lista de amigos -->
+                    REINICIAR JUEGO
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js" defer></script> <!-- Enlaza el archivo JavaScript con defer para cargarlo después del HTML -->
+</body>
+</html>
+
